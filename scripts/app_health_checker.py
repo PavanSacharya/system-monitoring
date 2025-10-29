@@ -3,19 +3,19 @@ import requests
 import logging
 from datetime import datetime
 
-# Ensure logs directory exists
+
 log_dir = os.path.join(os.path.dirname(__file__), '../logs')
 os.makedirs(log_dir, exist_ok=True)
 
-# Configure logging
+
 logging.basicConfig(
     filename=os.path.join(log_dir, 'app_status.log'),
     level=logging.INFO,
     format='%(asctime)s - %(levelname)s - %(message)s'
 )
 
-# URL of the application to monitor
-URL = "http://localhost:5000"  # Replace with your actual app URL
+
+URL = "http://localhost:5000"  
 
 def check_app_health():
     """Check if the application is running and responding correctly."""

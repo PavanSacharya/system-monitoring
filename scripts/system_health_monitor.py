@@ -3,11 +3,11 @@ import psutil
 import logging
 from datetime import datetime
 
-# Ensure logs directory exists
+s
 log_dir = os.path.join(os.path.dirname(__file__), '../logs')
 os.makedirs(log_dir, exist_ok=True)
 
-# Configure logging
+g
 logging.basicConfig(
     filename=os.path.join(log_dir, 'system_health.log'),
     level=logging.INFO,
