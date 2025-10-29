@@ -22,14 +22,14 @@ def check_app_health():
     try:
         response = requests.get(URL, timeout=5)
         if response.status_code == 200:
-            logging.info(f"✅ App is UP ({response.status_code})")
-            print("App is UP ✅")
+            logging.info(f" App is UP ({response.status_code})")
+            print("App is UP ")
         else:
-            logging.warning(f"⚠️ App responded with unexpected status {response.status_code}")
+            logging.warning(f" App responded with unexpected status {response.status_code}")
             print(f"App responded with status {response.status_code}")
     except requests.exceptions.RequestException as e:
-        logging.error(f"❌ App is DOWN - {e}")
-        print("App is DOWN ❌")
+        logging.error(f"App is DOWN - {e}")
+        print("App is DOWN")
 
 if __name__ == "__main__":
     print("Running Application Health Checker...")

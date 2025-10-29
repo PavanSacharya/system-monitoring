@@ -23,11 +23,11 @@ def check_system_health():
     logging.info(f"CPU: {cpu}%, Memory: {memory}%, Disk: {disk}%, Processes: {process_count}")
 
     if cpu > 80:
-        logging.warning("⚠️ High CPU usage detected!")
+        logging.warning(" High CPU usage detected!")
     if memory > 80:
-        logging.warning("⚠️ High Memory usage detected!")
+        logging.warning(" High Memory usage detected!")
     if disk > 90:
-        logging.warning("⚠️ Low Disk Space!")
+        logging.warning(" Low Disk Space!")
 
 if __name__ == "__main__":
     print("Running System Health Monitor...")
